@@ -4,7 +4,34 @@
 	},
 	"language": "Solidity",
 	"output": {
-		"abi": [],
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getInfo",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "x",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
 		"devdoc": {
 			"kind": "dev",
 			"methods": {},
@@ -33,11 +60,11 @@
 	},
 	"sources": {
 		"contracts/checkFunction.sol": {
-			"keccak256": "0x0716ace0e5a51fea55ef9571708e9a013e1852cac32e8b96ab8139cd55ff1809",
+			"keccak256": "0x8573c110a810e80e8681d1ec50e167f6d9f24be36b12e1ffd424310a19109468",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://c81e98f7dd3128c13e8f96543dfc8f3c0eefa658c6c15f8e3d160c2fd94d0eb5",
-				"dweb:/ipfs/QmXhxz1NgzBmaGa6ejp5kKF5nfH7zurntjmaPUczmt2wZY"
+				"bzz-raw://985090975266db408a6715c9795fae23d64b20ce00c42a6b9da5af254903f51d",
+				"dweb:/ipfs/QmdpuqMR4c3mZkzX5KqHLC7Vmgmu8xGomDcPh1pBRLeQfx"
 			]
 		}
 	},
