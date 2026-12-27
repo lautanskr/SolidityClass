@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/checkFunction.sol": "LearnFunction"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/checkFunction.sol": {
+			"keccak256": "0x0716ace0e5a51fea55ef9571708e9a013e1852cac32e8b96ab8139cd55ff1809",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://c81e98f7dd3128c13e8f96543dfc8f3c0eefa658c6c15f8e3d160c2fd94d0eb5",
+				"dweb:/ipfs/QmXhxz1NgzBmaGa6ejp5kKF5nfH7zurntjmaPUczmt2wZY"
+			]
+		}
+	},
+	"version": 1
+}
