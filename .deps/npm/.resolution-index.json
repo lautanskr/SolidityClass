@@ -39,8 +39,16 @@
   "contracts/checkFunction.sol": {
     "__sources__": {
       "contracts/checkFunction.sol": {
-        "content": "// SPDX-License-Identifier: GPL-3.0\r\n\r\npragma solidity >=0.8.2 <0.9.0;\r\ncontract LearnFunction{\r\n    \r\n    uint256 public x;\r\n    // get data with the help of function\r\n    function getInfo() public view returns(uint256){\r\n        return x;\r\n    }\r\n\r\n    function UpdateData(uint256 _x) public{\r\n        x = _x;\r\n\r\n    }\r\n\r\n    function get(uint256 _a, uint256 _b) public view returns(uint){\r\n        uint256 newnumber = _a + _b;\r\n        return newnumber;\r\n    }\r\n\r\n}",
+        "content": "// SPDX-License-Identifier: GPL-3.0\r\n\r\npragma solidity >=0.8.2 <0.9.0;\r\ncontract LearnFunction{\r\n    \r\n    uint256 public x;\r\n    // get data with the help of function\r\n    function getInfo() public view returns(uint256){\r\n        return x;   \r\n    }\r\n\r\n    function UpdateData(uint256 _x) public{\r\n        x = _x;\r\n\r\n    }\r\n     uint y= 10; \r\n    function Addition() public view returns(uint){\r\n        return y;\r\n\r\n    }\r\n\r\n    function getData(uint256 _a, uint256 _b) public pure returns(uint){\r\n        uint256 newnumber = _a + _b;\r\n        return newnumber;\r\n    }\r\n\r\n}",
         "file": "contracts/checkFunction.sol"
+      }
+    }
+  },
+  "contracts/func/testFunct.sol": {
+    "__sources__": {
+      "contracts/func/testFunct.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.3;\r\n\r\ncontract Cal{\r\n    uint256 value = 45; //0-2^256-1\r\n\r\n    function addtion() public view returns(uint256){\r\n        return value;\r\n    \r\n    }\r\n//for user input \r\n    function update(uint _value) public{\r\n\r\n        value = _value;\r\n\r\n    }\r\n\r\n    //make a calculator\r\n}\r\n",
+        "file": "contracts/func/testFunct.sol"
       }
     }
   }

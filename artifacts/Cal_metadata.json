@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "addtion",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_value",
+						"type": "uint256"
+					}
+				],
+				"name": "update",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/func/testFunct.sol": "Cal"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/func/testFunct.sol": {
+			"keccak256": "0x68eab06f0db094991dd018e66250ad6bd24992b79381769c0583a65ff4c9ce8d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7917e7b66a6e461d29effeadb6dad5bedcd75cb1ea8c3d7a192effa12f60fe6b",
+				"dweb:/ipfs/QmPCuUfjR1mFYDNBR7GH8QxVQ6SmU5Jb3Jwg5CSEYmzmTZ"
+			]
+		}
+	},
+	"version": 1
+}

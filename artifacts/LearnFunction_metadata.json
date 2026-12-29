@@ -6,6 +6,19 @@
 	"output": {
 		"abi": [
 			{
+				"inputs": [],
+				"name": "Addition",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
 				"inputs": [
 					{
 						"internalType": "uint256",
@@ -31,7 +44,7 @@
 						"type": "uint256"
 					}
 				],
-				"name": "get",
+				"name": "getData",
 				"outputs": [
 					{
 						"internalType": "uint256",
@@ -39,7 +52,7 @@
 						"type": "uint256"
 					}
 				],
-				"stateMutability": "view",
+				"stateMutability": "pure",
 				"type": "function"
 			},
 			{
@@ -97,11 +110,11 @@
 	},
 	"sources": {
 		"contracts/checkFunction.sol": {
-			"keccak256": "0xea36a4d31dac076709443c800a97ff520ad11b12b8e09376ce4378631a100376",
+			"keccak256": "0xa9446c45243eb435e0f0fe06ece9f6d9a2bee2043177be0851f5223a35f14b4b",
 			"license": "GPL-3.0",
 			"urls": [
-				"bzz-raw://0fae5c59dcfd222b210be72bf3947ea581cb9de163b63eabd2ef4dd1170635a8",
-				"dweb:/ipfs/QmaVr67kXccn9LifHcSeschYSmftrWdt1nqrgWthnaxpmC"
+				"bzz-raw://0a671fe83316105df4c6eec57639e948b1587373d4a677c78104f91c91a9d87d",
+				"dweb:/ipfs/QmXsDznxDFqEsmLXdWHecGim6hVQBnKHdnEdmmygXmPAhq"
 			]
 		}
 	},
