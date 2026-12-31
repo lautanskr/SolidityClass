@@ -28,14 +28,6 @@
       }
     }
   },
-  "contracts/DataType.sol": {
-    "__sources__": {
-      "contracts/DataType.sol": {
-        "content": "// SPDX-License-Identifier: GPL-3.0\r\n\r\npragma solidity >=0.8.2 <0.9.0;\r\n\r\ncontract DataType{\r\n    bool public hey;\r\n    bool public status = true;\r\n\r\n    //uint stands for usigned integere for non negative integers \r\n\r\n    uint public x;\r\n    uint256 public y;\r\n\r\n    int public minInt = type(int).min;\r\n\r\n\r\n    //Array\r\n\r\n    bytes1 public a = 0x45;\r\n    bytes1 public b = 0x57;\r\n\r\n    //address\r\n    address public addr = 0x5B38Da6a701c568545dCfcB03FcB875f56beddC4;\r\n\r\n\r\n\r\n\r\n}",
-        "file": "contracts/DataType.sol"
-      }
-    }
-  },
   "contracts/checkFunction.sol": {
     "__sources__": {
       "contracts/checkFunction.sol": {
@@ -44,11 +36,27 @@
       }
     }
   },
+  "contracts/DataType.sol": {
+    "__sources__": {
+      "contracts/DataType.sol": {
+        "content": "// SPDX-License-Identifier: GPL-3.0\r\n\r\npragma solidity >=0.8.2 <0.9.0;\r\n\r\ncontract DataType{\r\n    bool public hey;\r\n    bool public status = true;\r\n\r\n    //uint stands for usigned integere for non negative integers \r\n\r\n    uint public x;\r\n    uint256 public y;\r\n\r\n    int public minInt = type(int).min;\r\n\r\n\r\n    //Array\r\n\r\n    bytes1 public a = 0x45;\r\n    bytes1 public b = 0x57;\r\n\r\n    //address\r\n    address public addr = 0x5B38Da6a701c568545dCfcB03FcB875f56beddC4;\r\n\r\n\r\n\r\n\r\n}",
+        "file": "contracts/DataType.sol"
+      }
+    }
+  },
   "contracts/func/testFunct.sol": {
     "__sources__": {
       "contracts/func/testFunct.sol": {
-        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.3;\r\n\r\ncontract Cal{\r\n    uint256 value = 45; //0-2^256-1\r\n\r\n    function addtion() public view returns(uint256){\r\n        return value;\r\n    \r\n    }\r\n//for user input \r\n    function update(uint _value) public{\r\n\r\n        value = _value;\r\n\r\n    }\r\n\r\n    //make a calculator\r\n}\r\n",
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.3;\r\n\r\ncontract Cal{\r\n    uint256 value = 45; //0-2^256-1 //state variable\r\n\r\n    function addtion() public view returns(uint256){\r\n        return value;\r\n    \r\n    }\r\n//for user input for local variable\r\n    function update(uint _value) public{\r\n\r\n        value = _value;\r\n\r\n    }\r\n\r\n    //make a calculator\r\n//here a and b are local variable \r\n    function add(uint256 a, uint256 b) public pure returns(uint256){\r\n        return a+b;\r\n    }\r\n\r\n    function sub(int256 a, int256 b) public pure returns(int256){\r\n        return a-b;\r\n    }\r\n\r\n    function mult(int256 a, int256 b) public pure returns(int256){\r\n        return a*b;\r\n    }\r\n\r\n     function div(int256 a, int256 b) public pure returns(int256){\r\n        require(b!=0, \"Can not Divisible by Zero\");\r\n        return a/b;\r\n    }\r\n    \r\n    \r\n\r\n}\r\n",
         "file": "contracts/func/testFunct.sol"
+      }
+    }
+  },
+  "contracts/func/condtiontest.sol": {
+    "__sources__": {
+      "contracts/func/condtiontest.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.2;\r\n\r\ncontract StudentResult {\r\n    function checkResult(uint256 marks) public pure returns (string memory) {\r\n//if and else condition check \r\n        if (marks >= 40) {\r\n            return \"Pass\";\r\n        } else {\r\n            return \"Fail\";\r\n        }\r\n    }\r\n\r\n//keccak256 = hashing algorothm for etheeium and solidity like SHA256\r\n\r\n    function VoteCheck(uint256 age, string memory country) public pure returns(string memory){\r\n        if(age >=18 && keccak256(abi.encodePacked(country)) == keccak256(abi.encodePacked(\"Nepal\"))){\r\n            return \"You are eligible to Vote\";\r\n        } else {\r\n            return \"You are not eligible to vote\";\r\n        }\r\n\r\n    }\r\n}",
+        "file": "contracts/func/condtiontest.sol"
       }
     }
   }
