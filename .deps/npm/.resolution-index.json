@@ -20,14 +20,6 @@
       }
     }
   },
-  "contracts/1_Storage.sol": {
-    "__sources__": {
-      "contracts/1_Storage.sol": {
-        "content": "// SPDX-License-Identifier: GPL-3.0\n\npragma solidity >=0.8.2 <0.9.0;\n\n/**\n * @title Storage\n * @dev Store & retrieve value in a variable\n * @custom:dev-run-script ./scripts/deploy_with_ethers.ts\n */\ncontract Storage {\n\n    uint256 number;\n\n    /**\n     * @dev Store value in variable\n     * @param num value to store\n     */\n    function store(uint256 num) public {\n        number = num;\n    }\n\n    /**\n     * @dev Return value \n     * @return value of 'number'\n     */\n    function retrieve() public view returns (uint256){\n        return number;\n    }\n}",
-        "file": "contracts/1_Storage.sol"
-      }
-    }
-  },
   "contracts/checkFunction.sol": {
     "__sources__": {
       "contracts/checkFunction.sol": {
@@ -44,11 +36,27 @@
       }
     }
   },
-  "contracts/func/testFunct.sol": {
+  "contracts/1_Storage.sol": {
     "__sources__": {
-      "contracts/func/testFunct.sol": {
-        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.3;\r\n\r\ncontract Cal{\r\n    uint256 value = 45; //0-2^256-1 //state variable\r\n\r\n    function addtion() public view returns(uint256){\r\n        return value;\r\n    \r\n    }\r\n//for user input for local variable\r\n    function update(uint _value) public{\r\n\r\n        value = _value;\r\n\r\n    }\r\n\r\n    //make a calculator\r\n//here a and b are local variable \r\n    function add(uint256 a, uint256 b) public pure returns(uint256){\r\n        return a+b;\r\n    }\r\n\r\n    function sub(int256 a, int256 b) public pure returns(int256){\r\n        return a-b;\r\n    }\r\n\r\n    function mult(int256 a, int256 b) public pure returns(int256){\r\n        return a*b;\r\n    }\r\n\r\n     function div(int256 a, int256 b) public pure returns(int256){\r\n        require(b!=0, \"Can not Divisible by Zero\");\r\n        return a/b;\r\n    }\r\n    \r\n    \r\n\r\n}\r\n",
-        "file": "contracts/func/testFunct.sol"
+      "contracts/1_Storage.sol": {
+        "content": "// SPDX-License-Identifier: GPL-3.0\n\npragma solidity >=0.8.2 <0.9.0;\n\n/**\n * @title Storage\n * @dev Store & retrieve value in a variable\n * @custom:dev-run-script ./scripts/deploy_with_ethers.ts\n */\ncontract Storage {\n\n    uint256 number;\n\n    /**\n     * @dev Store value in variable\n     * @param num value to store\n     */\n    function store(uint256 num) public {\n        number = num;\n    }\n\n    /**\n     * @dev Return value \n     * @return value of 'number'\n     */\n    function retrieve() public view returns (uint256){\n        return number;\n    }\n}",
+        "file": "contracts/1_Storage.sol"
+      }
+    }
+  },
+  "contracts/array/dynamicbyte.sol": {
+    "__sources__": {
+      "contracts/array/dynamicbyte.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.2;\r\n\r\ncontract Array{\r\nbytes public b1 =\"abc\";\r\n\r\nfunction pushelem() public {\r\n    b1.push('d');\r\n}\r\nfunction getElemenet(uint i) public view returns(bytes1){\r\n    return b1[i];\r\n}\r\nfunction getlenght() public view returns(uint){\r\n    return b1.length;\r\n}\r\n\r\n}",
+        "file": "contracts/array/dynamicbyte.sol"
+      }
+    }
+  },
+  "contracts/func/functiontype.sol": {
+    "__sources__": {
+      "contracts/func/functiontype.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^ 0.8.2;\r\n\r\ncontract A{\r\n\r\nfunction f1() public pure returns(uint){\r\n    return 1;\r\n}\r\nfunction f2() private pure returns(uint){\r\n    return 2;\r\n}\r\nfunction f3() internal pure returns(uint){\r\n    return 3;\r\n}\r\nfunction f4() external pure returns(uint){\r\n    return 4;// can not call within the contract\r\n}\r\n}\r\ncontract B is A{\r\nuint public bx = f1(); //inherit by within so error in f4()\r\n} \r\n\r\ncontract C{\r\n    A obj = new A();\r\n    uint public ax = obj.f4();\r\n}",
+        "file": "contracts/func/functiontype.sol"
       }
     }
   },
@@ -57,6 +65,46 @@
       "contracts/func/condtiontest.sol": {
         "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.2;\r\n\r\ncontract StudentResult {\r\n    function checkResult(uint256 marks) public pure returns (string memory) {\r\n//if and else condition check \r\n        if (marks >= 40) {\r\n            return \"Pass\";\r\n        } else {\r\n            return \"Fail\";\r\n        }\r\n    }\r\n\r\n//keccak256 = hashing algorothm for etheeium and solidity like SHA256\r\n\r\n    function VoteCheck(uint256 age, string memory country) public pure returns(string memory){\r\n        if(age >=18 && keccak256(abi.encodePacked(country)) == keccak256(abi.encodePacked(\"Nepal\"))){\r\n            return \"You are eligible to Vote\";\r\n        } else {\r\n            return \"You are not eligible to vote\";\r\n        }\r\n\r\n    }\r\n}",
         "file": "contracts/func/condtiontest.sol"
+      }
+    }
+  },
+  "contracts/func/testFunct.sol": {
+    "__sources__": {
+      "contracts/func/testFunct.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.3;\r\n\r\ncontract Cal{\r\n    uint256 value = 45; //0-2^256-1 //state variable\r\n\r\n    function addtion() public view returns(uint256){\r\n        return value;\r\n    \r\n    }\r\n//for user input for local variable\r\n    function update(uint _value) public{\r\n\r\n        value = _value;\r\n\r\n    }\r\n\r\n    //make a calculator\r\n//here a and b are local variable \r\n    function add(uint256 a, uint256 b) public pure returns(uint256){\r\n        return a+b;\r\n    }\r\n\r\n    function sub(int256 a, int256 b) public pure returns(int256){\r\n        return a-b;\r\n    }\r\n\r\n    function mult(int256 a, int256 b) public pure returns(int256){\r\n        return a*b;\r\n    }\r\n\r\n     function div(int256 a, int256 b) public pure returns(int256){\r\n        require(b!=0, \"Can not Divisible by Zero\");\r\n        return a/b;\r\n    }\r\n    \r\n    \r\n\r\n}\r\n",
+        "file": "contracts/func/testFunct.sol"
+      }
+    }
+  },
+  "contracts/array/bytearray.sol": {
+    "__sources__": {
+      "contracts/array/bytearray.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.2;\r\n// fixe size array \r\n// bytes1 , bytes2, bytes3 ............ bytes32.\r\n//byte array\r\n/// 1 byte = 8 bits = 2 hex\r\n// 1 hexadecimal digit = 4 bits\r\n\r\ncontract Array{\r\n    bytes3 public b3; // 3 bytes array\r\n    bytes2 public b2; //2 bytes array\r\n\r\n    function setter() public{\r\n        b3 = 'abc';\r\n        b2 ='ab'; //ASCII\r\n    }\r\n\r\n}\r\n",
+        "file": "contracts/array/bytearray.sol"
+      }
+    }
+  },
+  "contracts/array/dynamicsize.sol": {
+    "__sources__": {
+      "contracts/array/dynamicsize.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.2;\r\n\r\ncontract Array{\r\n    uint[] public arr;\r\n\r\n    function pushelem(uint item) public{\r\n        arr.push(item);\r\n    }\r\n    function len() public view returns(uint){\r\n        return arr.length;\r\n    }\r\n    function popelem() public{\r\n        arr.pop();\r\n    }\r\n\r\n}",
+        "file": "contracts/array/dynamicsize.sol"
+      }
+    }
+  },
+  "contracts/array/fixedsize.sol": {
+    "__sources__": {
+      "contracts/array/fixedsize.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.2;\r\n\r\ncontract Array{\r\n    uint[4] public arr = [10,20,30,40]; //50 add throws error\r\n    function setter(uint index, uint value) public{\r\n        arr[index]=value;\r\n    }\r\n    function length() public view returns(uint){\r\n        return arr.length;\r\n    }\r\n}",
+        "file": "contracts/array/fixedsize.sol"
+      }
+    }
+  },
+  "contracts/loops/whileloop.sol": {
+    "__sources__": {
+      "contracts/loops/whileloop.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.2;\r\n\r\ncontract Array{\r\n    uint[3] public arr;\r\n    uint public count;\r\nfunction loop() public{\r\n    while(count<=arr.length){\r\n        arr[count]=count;\r\n        count++;\r\n    }\r\n    }\r\nfunction forloop() public{\r\n    for(uint i=count;i<arr.length;i++){\r\n        arr[count]= count;\r\n        count++;\r\n    }\r\n}\r\n}",
+        "file": "contracts/loops/whileloop.sol"
       }
     }
   }
